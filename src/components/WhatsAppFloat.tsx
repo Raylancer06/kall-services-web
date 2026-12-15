@@ -57,7 +57,7 @@ export function WhatsAppFloat() {
                 return (
                   <a
                     key={topic}
-                    href={`https://wa.me/?text=${text}`}
+                    href={`https://wa.me/919742714766?text=${text}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-between px-3 py-2.5 rounded-sm border border-[#128C7E]/25 bg-white hover:border-[#25D366] hover:bg-[#E7F8EE] font-label text-label-md text-[#075E54] transition-colors"

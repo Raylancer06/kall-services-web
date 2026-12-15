@@ -112,7 +112,7 @@ export function QuoteForm() {
 
         <div className="flex flex-wrap items-center gap-3">
           <a
-            href={`https://wa.me/?text=${whatsappSummary}`}
+            href={`https://wa.me/919742714766?text=${whatsappSummary}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
@@ -234,7 +234,7 @@ export function QuoteForm() {
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91 00000 00000"
+            placeholder="+91 97427 14766"
             inputMode="tel"
             className="w-full rounded border border-outline-variant bg-surface-container-lowest px-4 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
           />
@@ -247,7 +247,7 @@ export function QuoteForm() {
             required
             value={area}
             onChange={(e) => setArea(e.target.value)}
-            placeholder="Neighborhood / City"
+            placeholder="e.g. Yeshwantpur, Bengaluru"
             className="w-full rounded border border-outline-variant bg-surface-container-lowest px-4 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
           />
         </label>
@@ -274,7 +274,7 @@ export function QuoteForm() {
           <span>Confirm Appointment Request</span>
         </button>
         <a
-          href={`https://wa.me/?text=${whatsappSummary}`}
+          href={`https://wa.me/919742714766?text=${whatsappSummary}`}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"

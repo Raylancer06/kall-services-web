@@ -7,7 +7,7 @@ export function ServiceQuoteCta({
   title: string;
   description: string;
 }) {
-  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(
+  const whatsappHref = `https://wa.me/919742714766?text=${encodeURIComponent(
     `Hi Kall Services, I would like to book an appointment: ${title}`
   )}`;
 

@@ -11,7 +11,7 @@ export default function HomePage() {
           <div className="lg:col-span-7 flex flex-col gap-6 lg:pb-6">
             <div className="flex items-center gap-3 border-l-2 border-primary pl-3">
               <span className="font-label text-label-md uppercase text-primary">
-                Residential, Commercial &amp; Solar Property Care
+                Yeshwantpur, Bengaluru · Residential, Commercial &amp; Solar Care
               </span>
             </div>
 
@@ -38,7 +38,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 <a
-                  href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+                  href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-4 rounded font-label text-label-lg transition-opacity duration-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
@@ -631,13 +631,17 @@ export default function HomePage() {
               </p>
               <div className="bg-surface-container-lowest border border-outline-variant rounded-sm p-5 flex flex-col gap-3">
                 <span className="font-label text-label-md uppercase text-primary">
-                  Prefer Instant Chat?
+                  Direct Contact &amp; Location
                 </span>
                 <p className="font-body text-body-sm text-on-surface-variant">
-                  Message Kall Services directly on WhatsApp for quick scheduling or multi-service inquiries.
+                  Based in <strong className="text-on-surface font-medium">Yeshwantpur, Bengaluru</strong>. Call us at{' '}
+                  <a href="tel:+919742714766" className="text-primary font-medium hover:underline">
+                    +91 97427 14766
+                  </a>{' '}
+                  or message us on WhatsApp for quick scheduling.
                 </p>
                 <a
-                  href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20appointment."
+                  href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20appointment."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity w-fit"

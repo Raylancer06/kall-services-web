@@ -142,7 +142,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
-            href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+            href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
             target="_blank"
             rel="noopener noreferrer"
             className="hidden md:inline-flex items-center gap-1.5 border border-secondary text-primary bg-primary-tint px-4 py-2.5 rounded font-label text-label-lg hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
@@ -225,7 +225,7 @@ export function Navbar() {
               <span>Book Appointment</span>
             </Link>
             <a
-              href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+              href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-3 rounded font-label text-label-lg"

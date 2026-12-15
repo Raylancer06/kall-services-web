@@ -53,7 +53,7 @@ export default function FullHouseCleaningPage() {
                 <span>Book Home Cleaning</span>
               </Link>
               <a
-                href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Full%20House%20Cleaning."
+                href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Full%20House%20Cleaning."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-3.5 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
@@ -262,7 +262,7 @@ export default function FullHouseCleaningPage() {
                 <span>Book Appointment</span>
               </Link>
               <a
-                href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Full%20House%20Cleaning."
+                href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Full%20House%20Cleaning."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 border border-secondary-light text-on-primary px-6 py-3.5 rounded font-label text-label-lg hover:bg-primary-container transition-colors"

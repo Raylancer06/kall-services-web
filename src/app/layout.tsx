@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: '%s | Kall Services',
   },
   description:
-    'Kall Services Cleaning Company provides professional full house cleaning, water tank sanitization, bathroom descaling, architectural glass, and solar panel cleaning.',
+    'Kall Services Cleaning Company in Yeshwantpur, Bengaluru provides professional full house cleaning, water tank sanitization, bathroom descaling, architectural glass, and solar panel cleaning.',
 };
 
 export default function RootLayout({

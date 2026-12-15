@@ -70,16 +70,22 @@ export function Footer() {
 
           <div className="lg:col-span-3 flex flex-col gap-3">
             <span className="font-label text-label-md uppercase text-secondary-light">
-              Contact
+              Contact &amp; Location
             </span>
+            <span className="font-body text-body-sm text-primary-tint">
+              Yeshwantpur, Bengaluru, Karnataka
+            </span>
+            <a
+              href="tel:+919742714766"
+              className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors"
+            >
+              +91 97427 14766
+            </a>
             <span className="font-body text-body-sm text-primary-tint">
               hello@kallservices.com
             </span>
-            <span className="font-body text-body-sm text-primary-tint">
-              +91 00000 00000
-            </span>
             <a
-              href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+              href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
               target="_blank"
               rel="noopener noreferrer"
               className="font-body text-body-sm text-secondary-light hover:underline"

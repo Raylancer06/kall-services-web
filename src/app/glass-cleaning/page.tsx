@@ -51,7 +51,7 @@ export default function GlassCleaningPage() {
                 <span>Book Glass Cleaning</span>
               </Link>
               <a
-                href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Glass%20Cleaning."
+                href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Glass%20Cleaning."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
