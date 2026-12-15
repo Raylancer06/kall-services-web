@@ -3,11 +3,11 @@
 import { useState } from 'react';
 
 const QUICK_TOPICS = [
-  'Full House Cleaning',
-  'Water Tank Cleaning',
-  'Bathroom Cleaning',
-  'Glass Cleaning',
-  'Solar Panel Cleaning',
+  'Full House Cleaning (₹4,999)',
+  'Water Tank Cleaning 1000L (₹999)',
+  'Club House Cleaning (₹899)',
+  'Solar Panel Cleaning (₹600)',
+  'Bathroom Cleaning (₹599)',
 ];
 
 export function WhatsAppFloat() {
@@ -79,10 +79,10 @@ export function WhatsAppFloat() {
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
         aria-label="Chat with Kall Services on WhatsApp"
-        className="inline-flex items-center gap-2.5 bg-[#128C7E] hover:bg-[#075E54] text-white border border-[#25D366]/40 px-4 py-3 rounded-full font-label text-label-lg shadow-md transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075E54]"
+        className="inline-flex items-center gap-3 bg-[#128C7E] hover:bg-[#075E54] text-white border border-[#25D366]/40 px-6 py-4 rounded-full font-label text-[16px] font-bold shadow-xl transition-all hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075E54]"
       >
-        <span className="inline-block w-2 h-2 rounded-full bg-[#25D366]" aria-hidden="true" />
-        <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
+        <span className="inline-block w-2.5 h-2.5 rounded-full bg-[#25D366]" aria-hidden="true" />
+        <span className="material-symbols-outlined text-[24px]" aria-hidden="true">
           chat
         </span>
         <span>WhatsApp Chat</span>

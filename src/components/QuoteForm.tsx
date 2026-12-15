@@ -3,11 +3,12 @@
 import { FormEvent, useState } from 'react';
 
 const SERVICES = [
-  'Full House Cleaning',
-  'Water Tank Cleaning',
-  'Bathroom Cleaning',
+  'Full House Cleaning (₹4,999)',
+  'Water Tank Cleaning 1000L (₹999)',
+  'Club House Cleaning (₹899)',
+  'Solar Panel Cleaning (₹600)',
+  'Bathroom Cleaning (₹599)',
   'Glass Cleaning',
-  'Solar Panel Cleaning',
 ];
 
 const PROPERTY_TYPES = ['Apartment / Flat', 'Independent House / Villa', 'Office / Commercial'];
@@ -15,7 +16,7 @@ const PROPERTY_TYPES = ['Apartment / Flat', 'Independent House / Villa', 'Office
 const TIME_SLOTS = ['Morning (8–11 AM)', 'Midday (11 AM–2 PM)', 'Afternoon (2–5 PM)'];
 
 export function QuoteForm() {
-  const [selectedServices, setSelectedServices] = useState<string[]>(['Full House Cleaning']);
+  const [selectedServices, setSelectedServices] = useState<string[]>([SERVICES[0]]);
   const [propertyType, setPropertyType] = useState(PROPERTY_TYPES[0]);
   const [preferredDate, setPreferredDate] = useState('');
   const [timeSlot, setTimeSlot] = useState(TIME_SLOTS[0]);

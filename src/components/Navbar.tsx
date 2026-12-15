@@ -47,7 +47,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 bg-surface border-b border-outline-variant">
-      <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 h-16 sm:h-20 lg:h-24 flex items-center justify-between gap-gutter-md">
+      <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 h-20 sm:h-24 lg:h-28 flex items-center justify-between gap-gutter-md">
         <Link
           href="/"
           aria-label="Kall Services Home"
@@ -56,7 +56,7 @@ export function Navbar() {
           <img
             src="/images/logo-light.png"
             alt="Kall Services — Cleaning Company"
-            className="h-11 sm:h-14 lg:h-16 w-auto object-contain shrink-0"
+            className="h-16 sm:h-20 lg:h-24 w-auto object-contain shrink-0"
           />
         </Link>
 
@@ -127,10 +127,24 @@ export function Navbar() {
           </div>
 
           <Link
-            href="/#gallery"
-            className="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change"
+            href="/pricing"
+            className={`font-label text-label-lg py-1 transition-colors duration-state-change ${
+              pathname === '/pricing'
+                ? 'text-primary border-b-2 border-primary'
+                : 'text-on-surface-variant hover:text-on-surface'
+            }`}
           >
-            Gallery
+            Pricing
+          </Link>
+          <Link
+            href="/before-after"
+            className={`font-label text-label-lg py-1 transition-colors duration-state-change ${
+              pathname === '/before-after'
+                ? 'text-primary border-b-2 border-primary'
+                : 'text-on-surface-variant hover:text-on-surface'
+            }`}
+          >
+            Before &amp; After
           </Link>
           <Link
             href="/#book"
@@ -145,9 +159,9 @@ export function Navbar() {
             href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden md:inline-flex items-center gap-1.5 bg-[#128C7E] hover:bg-[#075E54] text-white px-4 py-2.5 rounded font-label text-label-lg transition-colors duration-state-change"
+            className="hidden md:inline-flex items-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-5 py-3 rounded font-label text-label-lg transition-colors duration-state-change"
           >
-            <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+            <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
               chat
             </span>
             <span>WhatsApp</span>
@@ -212,8 +226,21 @@ export function Navbar() {
                 </Link>
               ))}
             </div>
-            <Link href="/#gallery" className="font-title text-title-md text-on-surface py-1">
-              Gallery
+            <Link
+              href="/pricing"
+              className={`font-title text-title-md py-1 ${
+                pathname === '/pricing' ? 'text-primary' : 'text-on-surface'
+              }`}
+            >
+              Pricing
+            </Link>
+            <Link
+              href="/before-after"
+              className={`font-title text-title-md py-1 ${
+                pathname === '/before-after' ? 'text-primary' : 'text-on-surface'
+              }`}
+            >
+              Before &amp; After Photos
             </Link>
             <Link href="/#book" className="font-title text-title-md text-on-surface py-1">
               Book Appointment

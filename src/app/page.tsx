@@ -6,9 +6,9 @@ export default function HomePage() {
   return (
     <>
       {/* SECTION 02 — HERO */}
-      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 pt-6 pb-12 lg:pt-16 lg:pb-section">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
-          <div className="lg:col-span-7 flex flex-col gap-5 lg:gap-6 lg:pb-6">
+      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 pt-5 pb-12 lg:pt-16 lg:pb-section">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
+          <div className="order-2 lg:order-1 lg:col-span-7 flex flex-col gap-5 lg:gap-6 lg:pb-6">
             <div className="flex items-center gap-3 border-l-2 border-primary pl-3">
               <span className="font-label text-label-md uppercase text-primary">
                 Yeshwantpur, Bengaluru · Residential, Commercial &amp; Solar Care
@@ -83,12 +83,12 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="lg:col-span-5">
+          <div className="order-1 lg:order-2 lg:col-span-5">
             <div className="relative bg-primary p-2 sm:p-3 rounded-sm">
               <img
                 src="/images/hero-living.jpg"
                 alt="Kallservices cleaning specialist detailing a sunlit modern living room"
-                className="w-full aspect-[4/5] object-cover rounded-sm"
+                className="w-full aspect-[4/3] sm:aspect-[4/5] object-cover rounded-sm"
               />
             </div>
           </div>

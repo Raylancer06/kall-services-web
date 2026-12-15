@@ -23,7 +23,7 @@ export function Footer() {
               <img
                 src="/images/logo-dark.png"
                 alt="Kall Services — Cleaning Company"
-                className="h-[72px] sm:h-20 w-auto object-contain shrink-0"
+                className="h-24 sm:h-28 w-auto object-contain shrink-0"
               />
             </Link>
             <p className="font-body text-body-sm text-primary-tint max-w-sm text-pretty">
@@ -38,14 +38,14 @@ export function Footer() {
             <Link href="/" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
               Home
             </Link>
-            <Link href="/#about" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
-              About Us
+            <Link href="/pricing" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              Pricing
             </Link>
-            <Link href="/#gallery" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
-              Gallery
+            <Link href="/before-after" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              Before &amp; After
             </Link>
-            <Link href="/#quote" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
-              Contact
+            <Link href="/#book" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              Book Appointment
             </Link>
           </div>
 
