@@ -79,8 +79,9 @@ export function WhatsAppFloat() {
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
         aria-label="Chat with Kall Services on WhatsApp"
-        className="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-[#052E16] border border-[#128C7E]/30 px-4 py-3 rounded-full font-label text-label-lg shadow-md transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075E54]"
+        className="inline-flex items-center gap-2.5 bg-[#128C7E] hover:bg-[#075E54] text-white border border-[#25D366]/40 px-4 py-3 rounded-full font-label text-label-lg shadow-md transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075E54]"
       >
+        <span className="inline-block w-2 h-2 rounded-full bg-[#25D366]" aria-hidden="true" />
         <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
           chat
         </span>

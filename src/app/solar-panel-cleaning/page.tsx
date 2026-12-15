@@ -62,7 +62,7 @@ export default function SolarPanelCleaningPage() {
                 href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Solar%20Panel%20Cleaning."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-3.5 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
+                className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-6 py-3.5 rounded font-label text-label-lg transition-colors"
               >
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                   chat

@@ -115,7 +115,7 @@ export function QuoteForm() {
             href={`https://wa.me/919742714766?text=${whatsappSummary}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
+            className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-5 py-3 rounded font-label text-label-lg transition-colors"
           >
             <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
               chat
@@ -277,7 +277,7 @@ export function QuoteForm() {
           href={`https://wa.me/919742714766?text=${whatsappSummary}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
+          className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-5 py-3 rounded font-label text-label-lg transition-colors"
         >
           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
             chat

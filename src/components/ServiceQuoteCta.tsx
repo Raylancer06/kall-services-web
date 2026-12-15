@@ -38,7 +38,7 @@ export function ServiceQuoteCta({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 border border-secondary-light text-on-primary px-6 py-3.5 rounded font-label text-label-lg hover:bg-primary-container transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white border border-[#25D366]/40 px-6 py-3.5 rounded font-label text-label-lg transition-colors"
             >
               <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                 chat
