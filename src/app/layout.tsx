@@ -1,0 +1,45 @@
+import type { Metadata } from 'next';
+import './globals.css';
+import { Navbar } from '@/components/Navbar';
+import { Footer } from '@/components/Footer';
+import { WhatsAppFloat } from '@/components/WhatsAppFloat';
+
+export const metadata: Metadata = {
+  title: {
+    default: 'Kall Services — Cleaning Company | Homes, Tanks, Glass & Solar',
+    template: '%s | Kall Services',
+  },
+  description:
+    'Kall Services Cleaning Company provides professional full house cleaning, water tank sanitization, bathroom descaling, architectural glass, and solar panel cleaning.',
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className="scroll-smooth">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+          rel="stylesheet"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+        <div className="min-h-screen flex flex-col">
+          <Navbar />
+          <main id="top" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+          <WhatsAppFloat />
+        </div>
+      </body>
+    </html>
+  );
+}

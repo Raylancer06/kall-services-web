@@ -1,0 +1,116 @@
+'use client';
+
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+
+const SERVICE_LINKS = [
+  { href: '/full-house-cleaning', label: 'Full House Cleaning' },
+  { href: '/water-tank-cleaning', label: 'Water Tank Cleaning' },
+  { href: '/bathroom-cleaning', label: 'Bathroom Cleaning' },
+  { href: '/glass-cleaning', label: 'Glass Cleaning' },
+  { href: '/solar-panel-cleaning', label: 'Solar Panel Cleaning' },
+];
+
+export function Footer() {
+  const pathname = usePathname();
+
+  return (
+    <footer className="bg-primary text-on-primary">
+      <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-primary-container">
+          <div className="lg:col-span-4 flex flex-col gap-4">
+            <Link href="/" aria-label="Kall Services Home" className="inline-block w-fit">
+              <img
+                src="/images/logo-dark.png"
+                alt="Kall Services — Cleaning Company"
+                className="h-[72px] sm:h-20 w-auto object-contain shrink-0"
+              />
+            </Link>
+            <p className="font-body text-body-sm text-primary-tint max-w-sm text-pretty">
+              Professional cleaning and property-care services for residential homes, commercial spaces, water storage tanks, architectural glass, and rooftop solar installations.
+            </p>
+          </div>
+
+          <div className="lg:col-span-2 flex flex-col gap-3">
+            <span className="font-label text-label-md uppercase text-secondary-light">
+              Navigation
+            </span>
+            <Link href="/" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              Home
+            </Link>
+            <Link href="/#about" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              About Us
+            </Link>
+            <Link href="/#gallery" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              Gallery
+            </Link>
+            <Link href="/#quote" className="font-body text-body-sm text-on-primary hover:text-secondary-light transition-colors">
+              Contact
+            </Link>
+          </div>
+
+          <div className="lg:col-span-3 flex flex-col gap-3">
+            <span className="font-label text-label-md uppercase text-secondary-light">
+              Services
+            </span>
+            {SERVICE_LINKS.map((service) => (
+              <Link
+                key={service.href}
+                href={service.href}
+                className={`font-body text-body-sm transition-colors ${
+                  pathname === service.href
+                    ? 'text-accent font-semibold'
+                    : 'text-on-primary hover:text-secondary-light'
+                }`}
+              >
+                {service.label}
+              </Link>
+            ))}
+          </div>
+
+          <div className="lg:col-span-3 flex flex-col gap-3">
+            <span className="font-label text-label-md uppercase text-secondary-light">
+              Contact
+            </span>
+            <span className="font-body text-body-sm text-primary-tint">
+              hello@kallservices.com
+            </span>
+            <span className="font-body text-body-sm text-primary-tint">
+              +91 00000 00000
+            </span>
+            <a
+              href="https://wa.me/?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-body text-body-sm text-secondary-light hover:underline"
+            >
+              WhatsApp Direct
+            </a>
+            <div className="flex items-center gap-4 pt-2">
+              <Link href="/#quote" className="font-label text-label-md text-on-primary hover:text-secondary-light">
+                Instagram
+              </Link>
+              <Link href="/#quote" className="font-label text-label-md text-on-primary hover:text-secondary-light">
+                LinkedIn
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <span className="font-body text-body-sm text-primary-tint">
+            Kall Services — Cleaning Company
+          </span>
+          <div className="flex items-center gap-6">
+            <Link href="/#quote" className="font-body text-body-sm text-primary-tint hover:text-on-primary">
+              Privacy Policy
+            </Link>
+            <Link href="/#quote" className="font-body text-body-sm text-primary-tint hover:text-on-primary">
+              Terms &amp; Conditions
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

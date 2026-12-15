@@ -1,0 +1,53 @@
+import Link from 'next/link';
+
+export function ServiceQuoteCta({
+  title,
+  description,
+}: {
+  title: string;
+  description: string;
+}) {
+  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(
+    `Hi Kall Services, I would like to book an appointment: ${title}`
+  )}`;
+
+  return (
+    <section id="quote" className="bg-surface-container-lowest border-t border-outline-variant">
+      <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-16">
+        <div className="bg-primary text-on-primary p-8 sm:p-12 rounded-sm flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div className="max-w-xl flex flex-col gap-3">
+            <span className="font-label text-label-md uppercase text-secondary-light">
+              Ready When You Are
+            </span>
+            <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">
+              {title}
+            </h2>
+            <p className="font-body text-body-md text-primary-tint text-pretty">{description}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-4 shrink-0">
+            <Link
+              href="/#book"
+              className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-3.5 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
+            >
+              <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                calendar_month
+              </span>
+              <span>Book Appointment</span>
+            </Link>
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 border border-secondary-light text-on-primary px-6 py-3.5 rounded font-label text-label-lg hover:bg-primary-container transition-colors"
+            >
+              <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                chat
+              </span>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
