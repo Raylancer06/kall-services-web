@@ -24,10 +24,10 @@ export function ServiceQuoteCta({
             </h2>
             <p className="font-body text-body-md text-primary-tint text-pretty">{description}</p>
           </div>
-          <div className="flex flex-wrap items-center gap-4 shrink-0">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 shrink-0">
             <Link
               href="/#book"
-              className="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-3.5 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-6 py-3.5 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
             >
               <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                 calendar_month
@@ -38,7 +38,7 @@ export function ServiceQuoteCta({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white border border-[#25D366]/40 px-6 py-3.5 rounded font-label text-label-lg transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white border border-[#25D366]/40 px-6 py-3.5 rounded font-label text-label-lg transition-colors"
             >
               <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                 chat

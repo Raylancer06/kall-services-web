@@ -6,9 +6,9 @@ export default function HomePage() {
   return (
     <>
       {/* SECTION 02 — HERO */}
-      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 pt-10 pb-16 lg:pt-16 lg:pb-section">
+      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 pt-6 pb-12 lg:pt-16 lg:pb-section">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
-          <div className="lg:col-span-7 flex flex-col gap-6 lg:pb-6">
+          <div className="lg:col-span-7 flex flex-col gap-5 lg:gap-6 lg:pb-6">
             <div className="flex items-center gap-3 border-l-2 border-primary pl-3">
               <span className="font-label text-label-md uppercase text-primary">
                 Yeshwantpur, Bengaluru · Residential, Commercial &amp; Solar Care
@@ -23,11 +23,11 @@ export default function HomePage() {
               Professional cleaning solutions for Indian homes, offices, water tanks, architectural glass, and rooftop solar installations. Book your slot online or chat directly on WhatsApp.
             </p>
 
-            <div className="flex flex-col gap-3 pt-2">
-              <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-col gap-3 pt-1">
+              <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
                 <a
                   href="#book"
-                  className="inline-flex items-center justify-center gap-2.5 bg-primary text-on-primary px-7 py-4 rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-primary text-on-primary px-7 py-3.5 sm:py-4 rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                 >
                   <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
                     calendar_month
@@ -41,7 +41,7 @@ export default function HomePage() {
                   href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-6 py-4 rounded font-label text-label-lg transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075E54]"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-6 py-3.5 sm:py-4 rounded font-label text-label-lg transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#075E54]"
                 >
                   <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                     chat

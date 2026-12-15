@@ -121,7 +121,7 @@ export function GallerySection() {
   return (
     <section
       id="gallery"
-      className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-16 lg:py-section-lg"
+      className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-12 lg:py-section-lg"
     >
       {/* Header Row */}
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-outline-variant">
@@ -167,7 +167,7 @@ export function GallerySection() {
           <img
             src={activeItem.src}
             alt={activeItem.alt}
-            className="w-full h-[320px] sm:h-[420px] lg:h-[500px] object-cover"
+            className="w-full h-[230px] sm:h-[380px] lg:h-[500px] object-cover"
           />
           <div className="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1.5 rounded-sm font-label text-label-md tabular-nums">
             {activeItem.number} — {activeItem.tabLabel}
@@ -201,10 +201,10 @@ export function GallerySection() {
             </ul>
           </div>
 
-          <div className="pt-4 border-t border-primary-container flex flex-wrap items-center justify-between gap-4">
+          <div className="pt-4 border-t border-primary-container flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
             <Link
               href={activeItem.href}
-              className="inline-flex items-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-5 py-3 rounded font-label text-label-lg hover:opacity-90 transition-opacity"
             >
               <span>Explore {activeItem.tabLabel}</span>
               <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
@@ -212,18 +212,18 @@ export function GallerySection() {
               </span>
             </Link>
             <a
-              href="#quote"
-              className="font-label text-label-lg text-secondary-light hover:underline"
+              href="#book"
+              className="text-center sm:text-left font-label text-label-lg text-secondary-light hover:underline py-1"
             >
-              Get a Free Quote
+              Book Appointment
             </a>
           </div>
         </div>
       </div>
 
-      {/* Interactive 5-Card Thumbnail Selector Strip */}
+      {/* Interactive 5-Card Thumbnail Selector Strip (Swipeable on Mobile) */}
       <div
-        className="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4"
+        className="mt-5 flex overflow-x-auto snap-x snap-mandatory gap-3 pb-2 lg:grid lg:grid-cols-5 lg:gap-4 lg:overflow-visible lg:pb-0"
         role="tablist"
         aria-label="Visual showcase categories"
       >
@@ -236,7 +236,7 @@ export function GallerySection() {
               role="tab"
               aria-selected={isActive}
               onClick={() => setActiveIndex(idx)}
-              className={`group text-left rounded-sm border p-2.5 transition-colors flex flex-col gap-2.5 ${
+              className={`group text-left rounded-sm border p-2.5 transition-colors flex flex-col gap-2 min-w-[148px] snap-start shrink-0 lg:min-w-0 ${
                 isActive
                   ? 'border-primary bg-primary-tint'
                   : 'border-outline-variant bg-surface-container-lowest hover:border-primary'

@@ -47,7 +47,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 bg-surface border-b border-outline-variant">
-      <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 h-24 flex items-center justify-between gap-gutter-md">
+      <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 h-16 sm:h-20 lg:h-24 flex items-center justify-between gap-gutter-md">
         <Link
           href="/"
           aria-label="Kall Services Home"
@@ -56,7 +56,7 @@ export function Navbar() {
           <img
             src="/images/logo-light.png"
             alt="Kall Services — Cleaning Company"
-            className="h-14 sm:h-16 w-auto object-contain shrink-0"
+            className="h-11 sm:h-14 lg:h-16 w-auto object-contain shrink-0"
           />
         </Link>
 
@@ -180,21 +180,21 @@ export function Navbar() {
       {mobileOpen && (
         <div
           id="mobile-nav-drawer"
-          className="lg:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-md py-6"
+          className="lg:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-md py-5 pb-8"
         >
-          <nav className="flex flex-col gap-4" aria-label="Mobile navigation">
+          <nav className="flex flex-col gap-3" aria-label="Mobile navigation">
             <Link
               href="/"
-              className={`font-title text-title-md ${
+              className={`font-title text-title-md py-1 ${
                 pathname === '/' ? 'text-primary' : 'text-on-surface'
               }`}
             >
               Home
             </Link>
-            <Link href="/#about" className="font-title text-title-md text-on-surface">
+            <Link href="/#about" className="font-title text-title-md text-on-surface py-1">
               About Us
             </Link>
-            <div className="border-y border-outline-variant py-3 flex flex-col gap-2.5">
+            <div className="border-y border-outline-variant py-3 flex flex-col gap-2">
               <span className="font-label text-label-md uppercase text-on-surface-variant">
                 Services
               </span>
@@ -202,7 +202,7 @@ export function Navbar() {
                 <Link
                   key={service.href}
                   href={service.href}
-                  className={`font-body text-body-md pl-2 ${
+                  className={`font-body text-body-md pl-2 py-1 ${
                     pathname === service.href
                       ? 'text-primary font-semibold'
                       : 'text-on-surface'
@@ -212,29 +212,34 @@ export function Navbar() {
                 </Link>
               ))}
             </div>
-            <Link href="/#gallery" className="font-title text-title-md text-on-surface">
+            <Link href="/#gallery" className="font-title text-title-md text-on-surface py-1">
               Gallery
             </Link>
-            <Link href="/#book" className="font-title text-title-md text-on-surface">
+            <Link href="/#book" className="font-title text-title-md text-on-surface py-1">
               Book Appointment
             </Link>
-            <Link
-              href="/#book"
-              className="mt-2 inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded font-label text-label-lg"
-            >
-              <span>Book Appointment</span>
-            </Link>
-            <a
-              href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-6 py-3 rounded font-label text-label-lg transition-colors"
-            >
-              <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
-                chat
-              </span>
-              <span>Chat on WhatsApp</span>
-            </a>
+            <div className="grid grid-cols-2 gap-2.5 pt-2">
+              <a
+                href="tel:+919742714766"
+                className="inline-flex items-center justify-center gap-1.5 border border-outline-variant bg-surface text-on-surface px-4 py-3 rounded font-label text-label-md"
+              >
+                <span className="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">
+                  call
+                </span>
+                <span>Call Now</span>
+              </a>
+              <a
+                href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-1.5 bg-[#128C7E] hover:bg-[#075E54] text-white px-4 py-3 rounded font-label text-label-md transition-colors"
+              >
+                <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                  chat
+                </span>
+                <span>WhatsApp</span>
+              </a>
+            </div>
           </nav>
         </div>
       )}

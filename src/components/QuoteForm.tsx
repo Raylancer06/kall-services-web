@@ -266,10 +266,10 @@ export function QuoteForm() {
         />
       </label>
 
-      <div className="flex flex-wrap items-center gap-3 pt-1">
+      <div className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
         <button
           type="submit"
-          className="inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded font-label text-label-lg hover:bg-primary-container transition-colors"
+          className="w-full sm:w-auto inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3.5 sm:py-3 rounded font-label text-label-lg hover:bg-primary-container transition-colors"
         >
           <span>Confirm Appointment Request</span>
         </button>
@@ -277,7 +277,7 @@ export function QuoteForm() {
           href={`https://wa.me/919742714766?text=${whatsappSummary}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-5 py-3 rounded font-label text-label-lg transition-colors"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-5 py-3.5 sm:py-3 rounded font-label text-label-lg transition-colors"
         >
           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
             chat

@@ -15,7 +15,7 @@ export function Footer() {
   const pathname = usePathname();
 
   return (
-    <footer className="bg-primary text-on-primary">
+    <footer className="bg-primary text-on-primary pb-20 md:pb-0">
       <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-primary-container">
           <div className="lg:col-span-4 flex flex-col gap-4">

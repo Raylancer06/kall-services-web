@@ -3,6 +3,7 @@ import './globals.css';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { WhatsAppFloat } from '@/components/WhatsAppFloat';
+import { MobileBottomBar } from '@/components/MobileBottomBar';
 
 export const metadata: Metadata = {
   title: {
@@ -38,6 +39,7 @@ export default function RootLayout({
           </main>
           <Footer />
           <WhatsAppFloat />
+          <MobileBottomBar />
         </div>
       </body>
     </html>
