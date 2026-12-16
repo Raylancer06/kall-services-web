@@ -50,7 +50,7 @@ const COMPARISONS: BeforeAfterItem[] = [
     id: 'glass',
     number: '04',
     title: 'Glass & Window Cleaning',
-    price: 'On Quote',
+    price: '₹399',
     summary:
       'Rain-streaked, dusty architectural windows cleared to streak-free transparency inside and out.',
     beforeSrc: '/images/ba/glass-before.png',

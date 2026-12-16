@@ -96,6 +96,22 @@ const PRICING_PACKAGES = [
     ],
     href: '/car-wash',
   },
+  {
+    number: '07',
+    name: 'Glass Cleaning',
+    price: '₹399',
+    unit: 'Starting Package',
+    badge: 'Architectural Glass',
+    description:
+      'Streak-free interior and exterior window, sliding door, skylight, and commercial glass partition cleaning.',
+    includes: [
+      'Frame, sill & sliding track dusting',
+      'Low-residue microfiber glass wash',
+      'Precision commercial squeegee pass',
+      'Lint-free perimeter edge detailing',
+    ],
+    href: '/glass-cleaning',
+  },
 ];
 
 export default function PricingPage() {

@@ -8,6 +8,7 @@ const QUICK_TOPICS = [
   'Club House Cleaning (₹899)',
   'Solar Panel Cleaning (₹600)',
   'Bathroom Cleaning (₹599)',
+  'Glass Cleaning (₹399)',
   'Car Wash at Doorstep (₹299)',
 ];
 

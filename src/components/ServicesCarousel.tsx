@@ -99,8 +99,8 @@ const SERVICE_CARDS: ServiceCard[] = [
     number: '07',
     tag: 'Architectural Glass',
     title: 'Glass Cleaning',
-    price: 'On Quote',
-    unit: 'Residential & Commercial',
+    price: '₹399',
+    unit: 'Starting Package',
     description:
       'Streak-free interior and exterior window, sliding door, skylight, and commercial storefront cleaning.',
     highlights: ['Precision squeegee pass', 'Frames, sills & tracks'],

@@ -68,7 +68,7 @@ const TABS: TabItem[] = [
     id: 'glass',
     label: 'Glass',
     title: 'Architectural Glass Cleaning',
-    price: 'On Quote',
+    price: '₹399 Starting',
     summary:
       'Dried rain streaks and dust cleared from floor-to-ceiling sliding windows and frames for crystal-clear daylight.',
     beforeSrc: '/images/ba/glass-before.png',

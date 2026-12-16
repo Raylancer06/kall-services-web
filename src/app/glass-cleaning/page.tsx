@@ -30,7 +30,7 @@ export default function GlassCleaningPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pb-10">
           <div className="lg:col-span-8 flex flex-col gap-4">
             <span className="font-label text-label-md uppercase text-primary">
-              Service 04 — Architectural Glass
+              Service 04 — Architectural Glass · Starting ₹399
             </span>
             <h1 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
               Crystal-Clear Views. Beautiful Spaces.
@@ -48,7 +48,7 @@ export default function GlassCleaningPage() {
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                   calendar_month
                 </span>
-                <span>Book Glass Cleaning</span>
+                <span>Book Glass Cleaning (₹399)</span>
               </Link>
               <a
                 href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20Glass%20Cleaning."

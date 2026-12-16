@@ -11,8 +11,8 @@ const SERVICES = [
   'Club House (₹899)',
   'Solar Panel (₹600)',
   'Bathroom Cleaning (₹599)',
+  'Glass Cleaning (₹399)',
   'Car Wash at Doorstep (₹299)',
-  'Glass Cleaning',
 ];
 
 const PROPERTY_TYPES = ['Apartment / Flat', 'Independent House / Villa', 'Office / Commercial'];
