@@ -6,12 +6,22 @@ import { WhatsAppFloat } from '@/components/WhatsAppFloat';
 import { MobileBottomBar } from '@/components/MobileBottomBar';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://kallservices.in'),
   title: {
     default: 'Kall Services — Cleaning Company | Homes, Tanks, Glass & Solar',
     template: '%s | Kall Services',
   },
   description:
     'Kall Services Cleaning Company in Yeshwantpur, Bengaluru provides professional full house cleaning, water tank sanitization, bathroom descaling, architectural glass, and solar panel cleaning.',
+  openGraph: {
+    title: 'Kall Services — Cleaning Company',
+    description:
+      'Professional cleaning services in Yeshwantpur, Bengaluru — Full House, Bathroom, Water Tank, Glass, Solar Panel & Doorstep Car Wash.',
+    url: 'https://kallservices.in',
+    siteName: 'Kall Services',
+    locale: 'en_IN',
+    type: 'website',
+  },
 };
 
 export default function RootLayout({

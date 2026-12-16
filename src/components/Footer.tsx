@@ -82,9 +82,12 @@ export function Footer() {
             >
               +91 97427 14766
             </a>
-            <span className="font-body text-body-sm text-primary-tint">
-              hello@kallservices.com
-            </span>
+            <a
+              href="mailto:info@kallservices.in"
+              className="font-body text-body-sm text-primary-tint hover:text-secondary-light transition-colors"
+            >
+              info@kallservices.in
+            </a>
             <a
               href="https://wa.me/919742714766?text=Hi%20Kall%20Services%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service."
               target="_blank"
