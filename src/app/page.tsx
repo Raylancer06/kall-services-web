@@ -134,7 +134,7 @@ export default function HomePage() {
               Our Services
             </span>
             <h2 className="font-headline text-headline-lg-mobile md:text-display-md text-on-surface text-balance">
-              One Team. Five Ways to Make Your Space Better.
+              One Team. Six Ways to Make Your Space Better.
             </h2>
           </div>
           <div className="lg:col-span-5 flex flex-col lg:items-end gap-4">
@@ -156,6 +156,9 @@ export default function HomePage() {
               </Link>
               <Link href="/solar-panel-cleaning" className="px-3 py-1 rounded-sm bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface hover:border-primary hover:text-primary transition-colors">
                 05 Solar
+              </Link>
+              <Link href="/car-wash" className="px-3 py-1 rounded-sm bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface hover:border-primary hover:text-primary transition-colors">
+                06 Car Wash
               </Link>
             </div>
           </div>
@@ -374,7 +377,7 @@ export default function HomePage() {
                   Cool-Hour Service
                 </span>
                 <span className="px-2.5 py-1 rounded-sm bg-primary-container text-primary-tint font-label text-label-sm">
-                  Zero Chemicals
+                  Starting ₹600
                 </span>
               </div>
               <div className="pt-2 flex flex-wrap items-center gap-4">
@@ -387,8 +390,8 @@ export default function HomePage() {
                     arrow_forward
                   </span>
                 </Link>
-                <a href="#quote" className="font-label text-label-lg text-secondary-light hover:underline">
-                  Get Quote
+                <a href="#book" className="font-label text-label-lg text-secondary-light hover:underline">
+                  Book Now
                 </a>
               </div>
             </div>
@@ -398,6 +401,49 @@ export default function HomePage() {
                 alt="Technicians cleaning rooftop solar panels with a soft water-fed pole in clear daylight"
                 className="w-full h-full min-h-[280px] aspect-[16/9] object-cover"
               />
+            </div>
+          </div>
+        </article>
+
+        {/* Service 06: Car Wash at Doorstep */}
+        <article className="mt-6 lg:mt-8 bg-surface-container-lowest border border-outline-variant hover:border-primary transition-colors rounded-sm overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div className="lg:col-span-6 h-full">
+              <img
+                src="/images/car-wash.jpg"
+                alt="Kall Services technician washing a car at an Indian apartment driveway"
+                className="w-full h-full min-h-[260px] aspect-[16/10] object-cover"
+              />
+            </div>
+            <div className="lg:col-span-6 p-8 sm:p-10 lg:p-12 flex flex-col gap-4">
+              <div className="flex items-center gap-3">
+                <span className="font-label text-label-md uppercase text-primary tabular-nums">
+                  06 — Doorstep Care
+                </span>
+                <span className="px-2.5 py-0.5 rounded-sm bg-primary-tint text-on-primary-tint font-label text-label-sm font-semibold">
+                  ₹299 / Wash
+                </span>
+              </div>
+              <h3 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                Car Wash at Doorstep
+              </h3>
+              <p className="font-body text-body-md text-on-surface-variant text-pretty">
+                Scratch-safe exterior microfiber wash, wheel &amp; tyre cleaning, windshield wiping, and interior dusting right at your apartment or home parking spot.
+              </p>
+              <div className="pt-2 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/car-wash"
+                  className="inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-3 rounded font-label text-label-lg hover:bg-primary-container transition-colors"
+                >
+                  <span>Explore Service</span>
+                  <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                    arrow_forward
+                  </span>
+                </Link>
+                <Link href="/pricing" className="font-label text-label-lg text-primary hover:underline">
+                  View All Prices
+                </Link>
+              </div>
             </div>
           </div>
         </article>

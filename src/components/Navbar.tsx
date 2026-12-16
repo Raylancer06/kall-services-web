@@ -10,6 +10,7 @@ const SERVICE_LINKS = [
   { href: '/bathroom-cleaning', label: 'Bathroom Cleaning' },
   { href: '/glass-cleaning', label: 'Glass Cleaning' },
   { href: '/solar-panel-cleaning', label: 'Solar Panel Cleaning' },
+  { href: '/car-wash', label: 'Car Wash at Doorstep' },
 ];
 
 export function Navbar() {

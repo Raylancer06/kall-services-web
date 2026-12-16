@@ -3,11 +3,15 @@
 import { FormEvent, useState } from 'react';
 
 const SERVICES = [
-  'Full House Cleaning (₹4,999)',
-  'Water Tank Cleaning 1000L (₹999)',
-  'Club House Cleaning (₹899)',
-  'Solar Panel Cleaning (₹600)',
+  '1 BHK Full House (₹2,999)',
+  '2 BHK Full House (₹3,999)',
+  '3 BHK Full House (₹4,999)',
+  '4 BHK Full House (₹5,999)',
+  'Water Tank 1000L (₹999)',
+  'Club House (₹899)',
+  'Solar Panel (₹600)',
   'Bathroom Cleaning (₹599)',
+  'Car Wash at Doorstep (₹299)',
   'Glass Cleaning',
 ];
 

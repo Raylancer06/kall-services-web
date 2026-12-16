@@ -4,26 +4,17 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Pricing',
   description:
-    'Transparent cleaning service pricing from Kall Services in Yeshwantpur, Bengaluru — Full House Cleaning, Bathroom Cleaning, Water Tank Cleaning, Club House, and Solar Panel Cleaning.',
+    'Transparent cleaning service pricing from Kall Services in Yeshwantpur, Bengaluru — Full House Cleaning (1/2/3/4 BHK), Bathroom Cleaning, Water Tank Cleaning, Club House, Solar Panel Cleaning, and Car Wash at Doorstep.',
 };
 
+const BHK_PLANS = [
+  { label: '1 BHK', price: '₹2,999', note: 'Compact Apartments' },
+  { label: '2 BHK', price: '₹3,999', note: 'Standard Family Homes' },
+  { label: '3 BHK', price: '₹4,999', note: 'Spacious Residences' },
+  { label: '4 BHK', price: '₹5,999', note: 'Large Homes & Villas' },
+];
+
 const PRICING_PACKAGES = [
-  {
-    number: '01',
-    name: 'Full House Cleaning',
-    price: '₹4,999',
-    unit: 'Complete Home Package',
-    badge: 'Most Popular',
-    description:
-      'Deep room-by-room cleaning for living areas, bedrooms, kitchen degreasing, balconies, and floor polishing.',
-    includes: [
-      'Living, dining & bedroom dusting and vacuuming',
-      'Kitchen countertop, hob & cabinet exterior degreasing',
-      'Balcony wash, window sills & high-touch sanitization',
-      'Surface-safe floor mopping & final walkthrough',
-    ],
-    href: '/full-house-cleaning',
-  },
   {
     number: '02',
     name: 'Water Tank Cleaning',
@@ -88,6 +79,22 @@ const PRICING_PACKAGES = [
     ],
     href: '/bathroom-cleaning',
   },
+  {
+    number: '06',
+    name: 'Car Wash at Doorstep',
+    price: '₹299',
+    unit: 'Per Wash',
+    badge: 'Doorstep Care',
+    description:
+      'Convenient exterior foam wash, wheel & tyre cleaning, glass wiping, and interior vacuuming right at your parking spot.',
+    includes: [
+      'Scratch-safe microfiber exterior wash & dry buff',
+      'Wheel rim, arch & tyre dressing',
+      'Windshield & window streak-free wipe',
+      'Dashboard, mat & seat surface dusting',
+    ],
+    href: '/car-wash',
+  },
 ];
 
 export default function PricingPage() {
@@ -132,8 +139,78 @@ export default function PricingPage() {
         </div>
       </section>
 
-      {/* PRICING GRID */}
-      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-12 lg:py-section">
+      {/* FEATURED 01: FULL HOUSE CLEANING (1/2/3/4 BHK TIERS) */}
+      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 pt-12 lg:pt-16">
+        <div className="bg-surface-container-lowest border-2 border-primary rounded-sm overflow-hidden">
+          <div className="p-6 sm:p-8 lg:p-10 border-b border-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div className="flex flex-col gap-2 max-w-2xl">
+              <span className="font-label text-label-md uppercase text-primary tabular-nums">
+                01 — Most Popular Home Package
+              </span>
+              <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                Full House Cleaning
+              </h2>
+              <p className="font-body text-body-md text-on-surface-variant">
+                Complete room-by-room deep cleaning for living areas, bedrooms, kitchen degreasing, balconies, and floors—priced transparently by home size.
+              </p>
+            </div>
+            <Link
+              href="/full-house-cleaning"
+              className="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:underline shrink-0"
+            >
+              <span>View Full Checklist</span>
+              <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                arrow_forward
+              </span>
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-outline-variant">
+            {BHK_PLANS.map((plan) => {
+              const waText = encodeURIComponent(
+                `Hi Kall Services, I would like to book Full House Cleaning for ${plan.label} (${plan.price}).`
+              );
+              return (
+                <div key={plan.label} className="p-6 sm:p-7 flex flex-col justify-between gap-5">
+                  <div>
+                    <span className="font-label text-label-md uppercase text-primary block">
+                      {plan.label}
+                    </span>
+                    <span className="font-display text-display-md-mobile sm:text-display-md text-on-surface tabular-nums block mt-2">
+                      {plan.price}
+                    </span>
+                    <span className="font-body text-body-sm text-on-surface-variant block mt-1">
+                      {plan.note}
+                    </span>
+                  </div>
+                  <div className="flex flex-col gap-2">
+                    <a
+                      href={`https://wa.me/919742714766?text=${waText}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#128C7E] hover:bg-[#075E54] text-white px-4 py-3 rounded font-label text-label-md transition-colors"
+                    >
+                      <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                        chat
+                      </span>
+                      <span>Book {plan.label}</span>
+                    </a>
+                    <Link
+                      href="/#book"
+                      className="text-center font-label text-label-sm text-primary hover:underline py-1"
+                    >
+                      Schedule Online →
+                    </Link>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* OTHER SERVICES PRICING GRID */}
+      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-10 lg:py-section">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {PRICING_PACKAGES.map((pkg) => {
             const waText = encodeURIComponent(

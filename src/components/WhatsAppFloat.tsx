@@ -3,11 +3,12 @@
 import { useState } from 'react';
 
 const QUICK_TOPICS = [
-  'Full House Cleaning (₹4,999)',
+  'Full House Cleaning (from ₹2,999)',
   'Water Tank Cleaning 1000L (₹999)',
   'Club House Cleaning (₹899)',
   'Solar Panel Cleaning (₹600)',
   'Bathroom Cleaning (₹599)',
+  'Car Wash at Doorstep (₹299)',
 ];
 
 export function WhatsAppFloat() {

@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 
-type Category = 'house' | 'bathroom' | 'glass' | 'tank' | 'solar';
+type Category = 'house' | 'bathroom' | 'glass' | 'tank' | 'solar' | 'car';
 
 interface ShowcaseItem {
   id: Category;
@@ -103,6 +103,23 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     href: '/solar-panel-cleaning',
     src: '/images/solar-panel.jpg',
     alt: 'Indian technicians cleaning rooftop solar panels with soft water-fed brushes',
+  },
+  {
+    id: 'car',
+    number: '06',
+    tabLabel: 'Car Wash',
+    categoryLabel: 'Doorstep Care · ₹299',
+    title: 'Doorstep Exterior & Interior Wash',
+    summary:
+      'Microfiber foam wash, wheel & tyre scrubbing, and interior dusting right at your apartment or home parking spot.',
+    highlights: [
+      'Scratch-safe microfiber wash & dry buff',
+      'Wheel rims, arches & tyre cleaning',
+      'Windshield, glass & dashboard wipe',
+    ],
+    href: '/car-wash',
+    src: '/images/car-wash.jpg',
+    alt: 'Indian car-care technician washing a car at an apartment driveway',
   },
 ];
 
@@ -223,7 +240,7 @@ export function GallerySection() {
 
       {/* Interactive 5-Card Thumbnail Selector Strip (Swipeable on Mobile) */}
       <div
-        className="mt-5 flex overflow-x-auto snap-x snap-mandatory gap-3 pb-2 lg:grid lg:grid-cols-5 lg:gap-4 lg:overflow-visible lg:pb-0"
+        className="mt-5 flex overflow-x-auto snap-x snap-mandatory gap-3 pb-2 lg:grid lg:grid-cols-6 lg:gap-4 lg:overflow-visible lg:pb-0"
         role="tablist"
         aria-label="Visual showcase categories"
       >

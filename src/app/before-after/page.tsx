@@ -13,7 +13,7 @@ const COMPARISONS: BeforeAfterItem[] = [
     id: 'house',
     number: '01',
     title: 'Full House Cleaning',
-    price: '₹4,999',
+    price: 'From ₹2,999 (1–4 BHK)',
     summary:
       'Dusty marble floors, smudged balcony glass, and dull woodwork restored to a spotless, sunlit finish.',
     beforeSrc: '/images/before-house.jpg',
@@ -68,6 +68,18 @@ const COMPARISONS: BeforeAfterItem[] = [
     beforeAlt: 'Dust-covered rooftop solar panels before cleaning',
     afterSrc: '/images/solar-panel.jpg',
     afterAlt: 'Clean rooftop solar panels after soft-brush washing',
+  },
+  {
+    id: 'car',
+    number: '06',
+    title: 'Car Wash at Doorstep',
+    price: '₹299',
+    summary:
+      'Road dust, dried mud splashes, and dusty windshields transformed into a showroom-clean finish at your driveway.',
+    beforeSrc: '/images/before-car-wash.jpg',
+    beforeAlt: 'Dusty SUV parked in Indian driveway before car wash',
+    afterSrc: '/images/car-wash.jpg',
+    afterAlt: 'Clean SUV after doorstep car wash by Kall Services',
   },
 ];
 
