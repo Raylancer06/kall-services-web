@@ -16,10 +16,10 @@ const COMPARISONS: BeforeAfterItem[] = [
     price: 'From ₹2,999 (1–4 BHK)',
     summary:
       'Dusty marble floors, smudged balcony glass, and dull woodwork restored to a spotless, sunlit finish.',
-    beforeSrc: '/images/before-house.jpg',
-    beforeAlt: 'Dusty Indian living room before cleaning',
-    afterSrc: '/images/full-house.jpg',
-    afterAlt: 'Spotless Indian living room after Kall Services cleaning',
+    beforeSrc: '/images/ba/house-before.png',
+    beforeAlt: 'Messy living room before cleaning',
+    afterSrc: '/images/ba/house-after.png',
+    afterAlt: 'Spotless living-dining room after cleaning',
   },
   {
     id: 'bathroom',
@@ -28,10 +28,10 @@ const COMPARISONS: BeforeAfterItem[] = [
     price: '₹599',
     summary:
       'Stubborn hard-water limescale and soap film removed from frameless glass, stone vanities, and chrome fixtures.',
-    beforeSrc: '/images/before-bathroom.jpg',
-    beforeAlt: 'Indian bathroom shower glass with hard-water stains before cleaning',
-    afterSrc: '/images/bathroom-cleaning.jpg',
-    afterAlt: 'Polished frameless glass shower and vanity after cleaning',
+    beforeSrc: '/images/ba/bathroom-before.png',
+    beforeAlt: 'Dirty bathroom before cleaning',
+    afterSrc: '/images/ba/bathroom-after.png',
+    afterAlt: 'Spotless modern bathroom after cleaning',
   },
   {
     id: 'tank',
@@ -40,10 +40,10 @@ const COMPARISONS: BeforeAfterItem[] = [
     price: '₹999',
     summary:
       'Accumulated tank-bottom sludge, algae film, and mineral deposits extracted and sanitized with high-pressure gear.',
-    beforeSrc: '/images/before-tank.jpg',
-    beforeAlt: 'Rooftop water tank interior with sediment before cleaning',
-    afterSrc: '/images/water-tank.jpg',
-    afterAlt: 'Technician pressure-washing and sanitizing rooftop water tank',
+    beforeSrc: '/images/ba/tank-before.png',
+    beforeAlt: 'Dirty water tank before cleaning',
+    afterSrc: '/images/ba/tank-after.png',
+    afterAlt: 'Spotless 1000L water tank after cleaning',
   },
   {
     id: 'glass',
@@ -52,10 +52,10 @@ const COMPARISONS: BeforeAfterItem[] = [
     price: 'On Quote',
     summary:
       'Rain-streaked, dusty architectural windows cleared to streak-free transparency inside and out.',
-    beforeSrc: '/images/before-glass.jpg',
-    beforeAlt: 'Streaked and dusty floor-to-ceiling glass windows before cleaning',
-    afterSrc: '/images/glass-cleaning.jpg',
-    afterAlt: 'Crystal-clear architectural glass after squeegee cleaning',
+    beforeSrc: '/images/ba/glass-before.png',
+    beforeAlt: 'Grimy glass windows before cleaning',
+    afterSrc: '/images/ba/glass-after.png',
+    afterAlt: 'Spotless windows after cleaning',
   },
   {
     id: 'solar',
@@ -64,10 +64,10 @@ const COMPARISONS: BeforeAfterItem[] = [
     price: '₹600',
     summary:
       'Dust and bird residue gently washed away with soft water-fed brushes for maximum sunlight exposure.',
-    beforeSrc: '/images/before-solar.jpg',
-    beforeAlt: 'Dust-covered rooftop solar panels before cleaning',
-    afterSrc: '/images/solar-panel.jpg',
-    afterAlt: 'Clean rooftop solar panels after soft-brush washing',
+    beforeSrc: '/images/ba/solar-before.png',
+    beforeAlt: 'Solar panels before cleaning',
+    afterSrc: '/images/ba/solar-after.png',
+    afterAlt: 'Spotless solar panels after cleaning',
   },
   {
     id: 'car',
@@ -76,10 +76,10 @@ const COMPARISONS: BeforeAfterItem[] = [
     price: '₹299',
     summary:
       'Road dust, dried mud splashes, and dusty windshields transformed into a showroom-clean finish at your driveway.',
-    beforeSrc: '/images/before-car-wash.jpg',
-    beforeAlt: 'Dusty SUV parked in Indian driveway before car wash',
-    afterSrc: '/images/car-wash.jpg',
-    afterAlt: 'Clean SUV after doorstep car wash by Kall Services',
+    beforeSrc: '/images/ba/car-before.png',
+    beforeAlt: 'Mud-covered SUV before doorstep wash',
+    afterSrc: '/images/ba/car-after.png',
+    afterAlt: 'Glossy Tata SUV after cleaning',
   },
 ];
 

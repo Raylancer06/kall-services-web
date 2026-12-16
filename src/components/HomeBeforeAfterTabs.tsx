@@ -23,10 +23,10 @@ const TABS: TabItem[] = [
     price: 'From ₹2,999 (1–4 BHK)',
     summary:
       'Dusty marble floors, smudged balcony glass, and dull furniture restored to a spotless, sunlit finish.',
-    beforeSrc: '/images/before-house.jpg',
-    beforeAlt: 'Dusty Indian living room before cleaning',
-    afterSrc: '/images/full-house.jpg',
-    afterAlt: 'Spotless Indian living room after Kall Services cleaning',
+    beforeSrc: '/images/ba/house-before.png',
+    beforeAlt: 'Messy living room before cleaning',
+    afterSrc: '/images/ba/house-after.png',
+    afterAlt: 'Spotless living-dining room after cleaning',
   },
   {
     id: 'bathroom',
@@ -35,10 +35,10 @@ const TABS: TabItem[] = [
     price: '₹599 / Bathroom',
     summary:
       'Hard-water limescale and cloudy soap film removed from frameless glass, stone vanities, and chrome taps.',
-    beforeSrc: '/images/before-bathroom.jpg',
-    beforeAlt: 'Bathroom shower glass with hard-water stains before cleaning',
-    afterSrc: '/images/bathroom-cleaning.jpg',
-    afterAlt: 'Polished frameless glass shower and stone vanity after cleaning',
+    beforeSrc: '/images/ba/bathroom-before.png',
+    beforeAlt: 'Dirty bathroom before cleaning',
+    afterSrc: '/images/ba/bathroom-after.png',
+    afterAlt: 'Spotless modern bathroom after cleaning',
   },
   {
     id: 'tank',
@@ -47,10 +47,10 @@ const TABS: TabItem[] = [
     price: '₹999 / 1000L',
     summary:
       'Accumulated sediment, algae film, and mineral deposits extracted and sanitized with high-pressure equipment.',
-    beforeSrc: '/images/before-tank.jpg',
-    beforeAlt: 'Rooftop water tank before cleaning',
-    afterSrc: '/images/water-tank.jpg',
-    afterAlt: 'Rooftop water tank cleaned and sanitized',
+    beforeSrc: '/images/ba/tank-before.png',
+    beforeAlt: 'Dirty water tank before cleaning',
+    afterSrc: '/images/ba/tank-after.png',
+    afterAlt: 'Spotless 1000L water tank after cleaning',
   },
   {
     id: 'car',
@@ -59,10 +59,10 @@ const TABS: TabItem[] = [
     price: '₹299 / Wash',
     summary:
       'Road dust, dried mud splashes, and dusty windshields transformed into a showroom-clean finish right at your parking.',
-    beforeSrc: '/images/before-car-wash.jpg',
-    beforeAlt: 'Dusty SUV in apartment driveway before wash',
-    afterSrc: '/images/car-wash.jpg',
-    afterAlt: 'Clean SUV after doorstep car wash',
+    beforeSrc: '/images/ba/car-before.png',
+    beforeAlt: 'Mud-covered SUV before doorstep wash',
+    afterSrc: '/images/ba/car-after.png',
+    afterAlt: 'Glossy Tata SUV after cleaning',
   },
   {
     id: 'glass',
@@ -71,10 +71,10 @@ const TABS: TabItem[] = [
     price: 'On Quote',
     summary:
       'Dried rain streaks and dust cleared from floor-to-ceiling sliding windows and frames for crystal-clear daylight.',
-    beforeSrc: '/images/before-glass.jpg',
-    beforeAlt: 'Rain-streaked floor-to-ceiling windows before cleaning',
-    afterSrc: '/images/glass-cleaning.jpg',
-    afterAlt: 'Crystal-clear sliding glass windows after cleaning',
+    beforeSrc: '/images/ba/glass-before.png',
+    beforeAlt: 'Grimy glass windows before cleaning',
+    afterSrc: '/images/ba/glass-after.png',
+    afterAlt: 'Spotless windows after cleaning',
   },
   {
     id: 'solar',
@@ -83,10 +83,10 @@ const TABS: TabItem[] = [
     price: '₹600 Starting',
     summary:
       'Heavy rooftop dust, dried mud, and bird droppings gently washed away with soft water-fed brushes.',
-    beforeSrc: '/images/before-solar.jpg',
-    beforeAlt: 'Dusty rooftop solar panels before cleaning',
-    afterSrc: '/images/solar-panel.jpg',
-    afterAlt: 'Clean rooftop solar panels after soft-brush wash',
+    beforeSrc: '/images/ba/solar-before.png',
+    beforeAlt: 'Solar panels before cleaning',
+    afterSrc: '/images/ba/solar-after.png',
+    afterAlt: 'Spotless solar panels after cleaning',
   },
 ];
 
