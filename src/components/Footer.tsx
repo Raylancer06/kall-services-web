@@ -105,9 +105,25 @@ export function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <span className="font-body text-body-sm text-primary-tint">
-            Kall Services — Cleaning Company
-          </span>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+            <span className="font-body text-body-sm text-primary-tint">
+              Kall Services — Cleaning Company
+            </span>
+            <span className="hidden sm:inline text-primary-tint/50" aria-hidden="true">
+              ·
+            </span>
+            <span className="font-body text-body-sm text-primary-tint">
+              Website by{' '}
+              <a
+                href="https://raylancer.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-secondary-light hover:underline font-medium"
+              >
+                Raylancer Services
+              </a>
+            </span>
+          </div>
           <div className="flex items-center gap-6">
             <Link href="/#quote" className="font-body text-body-sm text-primary-tint hover:text-on-primary">
               Privacy Policy
