@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BeforeAfterCompare, type BeforeAfterItem } from '@/components/BeforeAfterCompare';
+import { ScrollReveal } from '@/components/MotionEffects';
 
 export const metadata: Metadata = {
   title: 'Before & After Cleaning Photos',
@@ -121,9 +122,11 @@ export default function BeforeAfterPage() {
         </div>
       </section>
 
-      <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-12 lg:py-section">
-        <BeforeAfterCompare items={COMPARISONS} />
-      </section>
+      <ScrollReveal>
+        <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-12 lg:py-section">
+          <BeforeAfterCompare items={COMPARISONS} />
+        </section>
+      </ScrollReveal>
     </>
   );
 }

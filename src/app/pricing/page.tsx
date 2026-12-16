@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { ScrollReveal } from '@/components/MotionEffects';
 
 export const metadata: Metadata = {
   title: 'Pricing',
@@ -140,6 +141,7 @@ export default function PricingPage() {
       </section>
 
       {/* FEATURED 01: FULL HOUSE CLEANING (1/2/3/4 BHK TIERS) */}
+      <ScrollReveal>
       <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 pt-12 lg:pt-16">
         <div className="bg-surface-container-lowest border-2 border-primary rounded-sm overflow-hidden">
           <div className="p-6 sm:p-8 lg:p-10 border-b border-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-6">
@@ -208,8 +210,10 @@ export default function PricingPage() {
           </div>
         </div>
       </section>
+      </ScrollReveal>
 
       {/* OTHER SERVICES PRICING GRID */}
+      <ScrollReveal delayMs={80}>
       <section className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-10 lg:py-section">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {PRICING_PACKAGES.map((pkg) => {
@@ -294,6 +298,7 @@ export default function PricingPage() {
           })}
         </div>
       </section>
+      </ScrollReveal>
     </>
   );
 }

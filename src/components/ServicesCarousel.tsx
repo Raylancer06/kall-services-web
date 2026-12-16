@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 interface ServiceCard {
   number: string;
@@ -112,19 +112,42 @@ const SERVICE_CARDS: ServiceCard[] = [
 
 export function ServicesCarousel() {
   const trackRef = useRef<HTMLDivElement>(null);
-  const [activeIndex, setActiveIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+
+  // Smooth, slow automatic horizontal movement
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || paused) return;
+
+    let rafId = 0;
+    let lastTime = performance.now();
+
+    function step(now: number) {
+      const track = trackRef.current;
+      const dt = Math.min(now - lastTime, 50);
+      lastTime = now;
+
+      if (track) {
+        // ~28 px per second for calm, readable slow movement
+        track.scrollLeft += (28 * dt) / 1000;
+        const halfWidth = track.scrollWidth / 2;
+        if (track.scrollLeft >= halfWidth) {
+          track.scrollLeft -= halfWidth;
+        }
+      }
+      rafId = requestAnimationFrame(step);
+    }
+
+    rafId = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(rafId);
+  }, [paused]);
 
   function scrollByCard(direction: 'prev' | 'next') {
     const track = trackRef.current;
     if (!track) return;
-    const cardWidth = track.firstElementChild
-      ? (track.firstElementChild as HTMLElement).offsetWidth + 24
-      : 360;
-    const nextIdx =
-      direction === 'next'
-        ? Math.min(activeIndex + 1, SERVICE_CARDS.length - 1)
-        : Math.max(activeIndex - 1, 0);
-    setActiveIndex(nextIdx);
+    const cardWidth = 390;
     track.scrollBy({
       left: direction === 'next' ? cardWidth : -cardWidth,
       behavior: 'smooth',
@@ -179,20 +202,24 @@ export function ServicesCarousel() {
         </div>
       </div>
 
-      {/* Horizontal Carousel Track */}
+      {/* Auto-Moving Carousel Track (pauses on hover/touch) */}
       <div
         ref={trackRef}
-        className="mt-8 flex overflow-x-auto snap-x snap-mandatory gap-5 lg:gap-6 pb-4 scroll-smooth"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+        onTouchStart={() => setPaused(true)}
+        onTouchEnd={() => setPaused(false)}
+        className="mt-8 flex overflow-x-auto gap-5 lg:gap-6 pb-4"
         style={{ scrollbarWidth: 'thin' }}
       >
-        {SERVICE_CARDS.map((card) => {
+        {[...SERVICE_CARDS, ...SERVICE_CARDS].map((card, idx) => {
           const waText = encodeURIComponent(
             `Hi Kall Services, I would like to book ${card.title} (${card.price}).`
           );
           return (
             <article
-              key={card.number}
-              className="snap-start shrink-0 w-[85vw] sm:w-[360px] lg:w-[390px] bg-surface-container-lowest border border-outline-variant hover:border-primary transition-colors rounded-sm overflow-hidden flex flex-col justify-between group"
+              key={`${card.number}-${idx}`}
+              className="shrink-0 w-[84vw] sm:w-[360px] lg:w-[385px] bg-surface-container-lowest border border-outline-variant hover:border-primary transition-colors rounded-sm overflow-hidden flex flex-col justify-between group"
             >
               <div>
                 <div className="relative overflow-hidden">

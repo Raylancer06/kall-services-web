@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { HomeBeforeAfterTabs } from '@/components/HomeBeforeAfterTabs';
+import { ParallaxBox, ScrollReveal } from '@/components/MotionEffects';
 import { QuoteForm } from '@/components/QuoteForm';
 import { ReviewsSection } from '@/components/ReviewsSection';
 import { ServicesCarousel } from '@/components/ServicesCarousel';
@@ -83,25 +84,32 @@ export default function HomePage() {
           </div>
 
           <div className="order-1 lg:order-2 lg:col-span-5">
-            <div className="relative bg-primary p-2 sm:p-3 rounded-sm">
-              <img
-                src="/images/hero-living.jpg"
-                alt="Kall Services cleaning specialist detailing a sunlit modern Indian living room"
-                className="w-full aspect-[4/3] sm:aspect-[4/5] object-cover rounded-sm"
-              />
-            </div>
+            <ParallaxBox speed={0.08}>
+              <div className="relative bg-primary p-2 sm:p-3 rounded-sm">
+                <img
+                  src="/images/hero-living.jpg"
+                  alt="Kall Services cleaning specialist detailing a sunlit modern Indian living room"
+                  className="w-full aspect-[4/3] sm:aspect-[4/5] object-cover rounded-sm"
+                />
+              </div>
+            </ParallaxBox>
           </div>
         </div>
       </section>
 
       {/* SECTION 02 — SERVICES & PRICING CAROUSEL */}
-      <ServicesCarousel />
+      <ScrollReveal>
+        <ServicesCarousel />
+      </ScrollReveal>
 
       {/* SECTION 03 — TABBED BEFORE & AFTER TRANSFORMATIONS */}
-      <HomeBeforeAfterTabs />
+      <ScrollReveal>
+        <HomeBeforeAfterTabs />
+      </ScrollReveal>
 
       {/* SECTION 04 — WHY KALL SERVICES + HOW IT WORKS */}
-      <section className="bg-surface-container-lowest border-b border-outline-variant">
+      <ScrollReveal>
+        <section className="bg-surface-container-lowest border-b border-outline-variant">
         <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-12 lg:py-section">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
             <div className="lg:col-span-5 flex flex-col gap-4">
@@ -153,17 +161,21 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </ScrollReveal>
 
       {/* SECTION 05 — ABOUT THE TEAM */}
+      <ScrollReveal>
       <section id="about" className="bg-surface-container-low">
         <div className="max-w-[1440px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-12 py-12 lg:py-section">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-6">
-              <img
-                src="/images/about-team.jpg"
-                alt="Kall Services property-care team with organized commercial equipment"
-                className="w-full aspect-[4/3] object-cover rounded-sm"
-              />
+              <ParallaxBox speed={0.06}>
+                <img
+                  src="/images/about-team.jpg"
+                  alt="Kall Services property-care team with organized commercial equipment"
+                  className="w-full aspect-[4/3] object-cover rounded-sm"
+                />
+              </ParallaxBox>
             </div>
             <div className="lg:col-span-6 flex flex-col gap-5">
               <span className="font-label text-label-md uppercase text-primary">
@@ -182,11 +194,15 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </ScrollReveal>
 
-      {/* SECTION 06 — REAL-LOOKING TESTIMONIALS & LEAVE A REVIEW */}
-      <ReviewsSection />
+      {/* SECTION 06 — DUAL MARQUEE TESTIMONIALS (20+ REVIEWS) */}
+      <ScrollReveal>
+        <ReviewsSection />
+      </ScrollReveal>
 
       {/* SECTION 07 — APPOINTMENT BOOKING & WHATSAPP */}
+      <ScrollReveal>
       <section id="book" className="bg-surface-container-low border-t border-outline-variant">
         <div
           id="quote"
@@ -234,6 +250,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </ScrollReveal>
     </>
   );
 }
