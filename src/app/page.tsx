@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { GallerySection } from '@/components/GallerySection';
 import { QuoteForm } from '@/components/QuoteForm';
+import { ReviewsSection } from '@/components/ReviewsSection';
 
 export default function HomePage() {
   return (
@@ -660,6 +661,9 @@ export default function HomePage() {
           </article>
         </div>
       </section>
+
+      {/* SECTION 09B — INTERACTIVE CLIENT REVIEWS */}
+      <ReviewsSection />
 
       {/* SECTION 10 — APPOINTMENT BOOKING & WHATSAPP */}
       <section id="book" className="bg-surface-container-low border-t border-outline-variant">
